@@ -21,7 +21,7 @@ public class LinearRegression {
         return value2;
     }
 
-    public void setValue2(int[] valuesOfY) {
+    public void setValue2(int[] value2) {
         this.value2 = value2;
     }
 
@@ -33,21 +33,13 @@ public class LinearRegression {
         this.value1 = value1;
     }
 
-    public int[] calculateProductOfXAndY() {
-        int[] productOfXAndY = new int[dataPoint];
+    public int[] productOfValue1AndValue2() {
+        int[] value1TimesValue2 = new int[dataPoint];
         for (int count = 0; count < dataPoint; count++) {
-            productOfXAndY[count] = value1[count] * value2[count];
+            value1TimesValue2[count] = value1[count] * value2[count];
 
         }
-        return productOfXAndY;
-    }
-
-    public int[] calculateProductOfXandX() {
-        int[] productOfXandX = new int[dataPoint];
-        for (int count = 0; count < dataPoint; count++) {
-            productOfXandX[count] = value1[count] * value1[count];
-        }
-        return productOfXandX;
+        return value1TimesValue2;
     }
 
     public int getSumOfNumbers(int[] numbers) {
